@@ -1,0 +1,6 @@
+Proteger contraseñas.
+No compartir credenciales.
+Mantener software actualizado.
+Proteger las credenciales de los usuarios.
+No exponer datos personales.
+Utilizar conexiones seguras.

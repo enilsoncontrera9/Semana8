@@ -1,0 +1,11 @@
+¿Qué información muestra cada comando?
+
+El comando uname -a muestra información sobre el sistema operativo, como el kernel, la arquitectura y otros datos 
+técnicos del equipo.
+
+El comando whoami muestra el nombre del usuario que está utilizando la sesión actual.
+
+¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+
+Conocer esta información es útil para administrar un servidor porque permite verificar el entorno de trabajo, identificar 
+el usuario activo y facilitar tareas de configuración, mantenimiento y seguridad. 
